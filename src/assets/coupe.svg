@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#100f19"/><stop offset=".75" stop-color="#54402d"/><stop offset="1" stop-color="#11101a"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff3be"/><stop offset=".35" stop-color="#ebb258"/><stop offset=".51" stop-color="#fff2bd"/><stop offset=".64" stop-color="#da9534"/><stop offset=".86" stop-color="#73411e"/><stop offset="1" stop-color="#ffcc6a"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2=".2"><stop stop-color="#51453d"/><stop offset=".6" stop-color="#151525"/><stop offset="1" stop-color="#645343"/></linearGradient>
+    <g id="wheel">
+      <circle r="18" fill="#090910" stroke="#312a27" stroke-width="2"/>
+      <circle r="12" stroke="#f9d797" stroke-width="1.5" fill="#21202a"/>
+      <path stroke="#c89b59" stroke-width="2" d="M0-11V11M-11 0H11M-8-8 8 8M8-8-8 8"/>
+      <circle r="4" fill="#14141e" stroke="#fff0ce"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h320v140H0z"/>
+  <circle cx="232" cy="54" r="35" fill="#ffcd75"/>
+  <path fill="#28212a" d="M0 52 42 31 77 57 113 40 148 57 184 41 238 68 280 38 320 54V99H0Z"/>
+  <path fill="#16151f" d="M0 41 65 65 92 49 152 72 210 55 247 70 320 37V110H0Z"/>
+  <path stroke="#fbc574" opacity=".4" d="M0 110H320M10 117H79M219 124H320M114 130H174"/>
+  <ellipse cx="157" cy="111" rx="134" ry="6" fill="#07070c"/>
+  <path fill="url(#gold)" stroke="#f4bb68" d="M36 90 39 73 74 67 111 48Q136 40 166 46L215 68Q256 69 278 83L286 99 268 102H40L30 98Z"/>
+  <path fill="url(#glass)" stroke="#2d201d" stroke-width="2" d="M84 68 114 51Q136 45 165 50L205 68Z"/>
+  <path stroke="#1a1620" stroke-width="5" d="M129 48 123 69"/>
+  <path fill="#231a1a" d="M99 81 202 76 172 94 112 96 165 89Z"/>
+  <path fill="#fff7d9" d="M244 79 275 83 280 89 259 86Z"/>
+  <path fill="#ff5857" d="M38 75H62L54 81H37Z"/>
+  <path stroke="#ffeda6" fill="none" d="M100 99H211M36 72Q70 69 100 74H211Q236 68 261 77"/>
+  <use href="#wheel" x="77" y="95"/><use href="#wheel" x="235" y="95"/>
+</svg>
