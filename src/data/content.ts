@@ -10,38 +10,54 @@ export const profile = {
   name: "Adarsh Gajula",
   suffix: ".dev",
   status: "Available for work",
-  greeting: "Hi, I’m",
-  roles: ["Data Analyst", "ML Explorer", "AI Builder", "Insight Hunter"],
+  portraitAlt:
+    "Adarsh Gajula in a navy suit with cybernetic details along one side of his face",
+  scroll: "Play a quick game",
+  roles: [
+    "Data Analyst",
+    "ML Explorer",
+    "Project Manager",
+    "Vibe-Coder",
+    "Insight Hunter",
+  ],
   tagline:
-    "Turning messy data into smart decisions with machine learning, analytics, and a little curiosity.",
+    "I build dashboards and software around everyday questions, from traffic delays to how students study together.",
   email: "adarsh259gajula@gmail.com",
   formSubmitId: "8620061d87e944abf1c4d2fc9be8b326",
   resumeUrl: "",
-  bio: "I’m a product management intern at IGEN WORLD in Bengaluru. I use Python, SQL, and dashboards to explore data, and I’m learning how AI can help solve everyday problems.",
-  skills: {
-    "Microsoft 365": "Intermediate",
-    Python: "Intermediate",
-    "Tableau / Power BI": "Intermediate",
-    "AI/ML": "Beginner",
-    SQL: "Intermediate",
-    "Project/Product Management": "Working Experience",
-  },
-  facts: [
-    {
-      title: "🚀 I see everyday problems as potential tech projects",
-      detail: "There’s always something to build, automate, or improve.",
-    },
-    {
-      title: "🤖 I want to build my own JARVIS",
-      detail:
-        "Having a personal AI assistant sounds cooler than managing everything myself.",
-    },
-    {
-      title: "💻 I’ve done my share of vibe coding",
-      detail:
-        "I’ve also participated in a few hackathons, including Odoo x NMIT 2026.",
-    },
+  bio: [
+    "Hey, I'm Adarsh Gajula — a tech enthusiast, aspiring data scientist, and product management professional passionate about building meaningful digital experiences.",
+    "I enjoy working at the intersection of technology, data, and business, transforming complex problems into practical, user-centric solutions. With hands-on experience in product management, programming, and data analytics, I'm constantly exploring emerging technologies, artificial intelligence, and automation.",
+    "My interests extend beyond writing code to understanding how technology can solve real-world challenges, improve decision-making, and create business value. I enjoy turning ideas into structured strategies, designing intuitive product experiences, and uncovering meaningful insights from data.",
+    "I am particularly fascinated by AI-powered solutions, intelligent systems, and the evolving digital ecosystem. I thrive in environments that encourage innovation, collaboration, critical thinking, and creative problem-solving.",
+    "Driven by curiosity, creativity, and an entrepreneurial mindset, I believe in continuous learning, experimenting with new ideas, and building things that make a difference. My goal is to bridge the gap between technical innovation and business impact while growing both personally and professionally.",
   ],
+  motto: "Always learning. Always building. Always evolving.",
+  education: "Computer Science & Data Science from Somaiya Vidyavihar University and Jain Deemed-to-be University.",
+  skills: {
+    Python: "Intermediate",
+    Tableau: "Intermediate",
+    "Power BI": "Intermediate",
+    "AI & machine learning": "Fundamentals",
+    SQL: "Intermediate",
+    "Project & product management": "Working experience",
+    "Microsoft 365": "Intermediate",
+  },
+};
+export const runner = {
+  title: "Night Shift",
+  ready: "Start run",
+  jump: "Jump",
+  paused: "Resume run",
+  over: "Run again",
+  pause: "Pause run",
+  resume: "Resume run",
+  best: "Best",
+  instructions:
+    "Tap or press Space to jump over rooftop vents. Jump again in midair for an extra boost.",
+  end: "Run over",
+  stopped: "Paused",
+  subtitle: "Rooftop run",
 };
 export const nav = ["About", "Projects", "Experience", "Socials"];
 export const ui = {
@@ -51,18 +67,8 @@ export const ui = {
   theme: "Toggle color theme",
   menu: "Navigation menu",
   top: "Back to top",
-  lab: "Live Data Playground",
-  live: "Live",
-  refresh: "Refresh sample data",
-  table: "Model Metrics",
-  bar: "Model Accuracy",
-  line: "Training Loss",
-  epoch: "Epoch",
-  loss: "Loss",
-  columns: ["Model", "Accuracy", "F1", "Latency"],
-  skills: "Skills",
+  skills: "Tools & skills",
   certificate: "View certificate",
-  facts: "Fun facts",
   demo: "Live",
   source: "GitHub",
   close: "Close",
@@ -90,57 +96,6 @@ export const ui = {
     "FormSubmit processes your contact details and message for email delivery.",
   rights: "All rights reserved.",
 };
-export const stats = [
-  { value: 5, label: "Projects", suffix: "+" },
-  { value: 10, label: "Datasets Explored", suffix: "+" },
-  { value: 3, label: "Projects Deployed", suffix: "+" },
-];
-export const models = [
-  {
-    name: "Random Forest",
-    short: "RF",
-    accuracy: 94.2,
-    f1: 0.93,
-    latency: 24,
-    color: "#9364ff",
-  },
-  {
-    name: "XGBoost",
-    short: "XGB",
-    accuracy: 96.8,
-    f1: 0.96,
-    latency: 18,
-    color: "#2dd4ee",
-  },
-  {
-    name: "SVM",
-    short: "SVM",
-    accuracy: 89.5,
-    f1: 0.88,
-    latency: 12,
-    color: "#f472b6",
-  },
-  {
-    name: "Neural Net",
-    short: "NN",
-    accuracy: 95.1,
-    f1: 0.94,
-    latency: 32,
-    color: "#a3e635",
-  },
-  {
-    name: "Logistic Reg.",
-    short: "LR",
-    accuracy: 86.3,
-    f1: 0.85,
-    latency: 8,
-    color: "#fbbf60",
-  },
-];
-export const losses = [
-  0.96, 0.79, 0.69, 0.72, 0.52, 0.43, 0.47, 0.35, 0.29, 0.32, 0.23, 0.2, 0.23,
-  0.15, 0.14, 0.12, 0.13, 0.09, 0.08, 0.06,
-];
 export const socials = [
   {
     name: "GitHub",
@@ -222,7 +177,7 @@ const dayflow: Project = {
     "FastAPI",
     "MongoDB Atlas",
   ],
-  color: "#a78bfa",
+  color: "#ff6266",
   live: "",
   github: "https://github.com/adarsh259gajula-eng/DayFlow-HR-Management-System",
   showcase: {
@@ -263,7 +218,7 @@ const flowSync: Project = {
   detail:
     "FlowSync compares green-light timings at one simulated intersection. It estimates how shorter waits could reduce fuel use and CO₂ emissions.",
   tags: ["React", "Python", "FastAPI", "Pandas", "NumPy", "Scikit-learn"],
-  color: "#22d3ee",
+  color: "#ff6266",
   live: "",
   github: "https://github.com/adarsh259gajula-eng/FlowSync-Hackathon",
   showcase: {
@@ -296,7 +251,7 @@ const driveLuxx: Project = {
     "OpenAI API",
     "WeatherAPI",
   ],
-  color: "#f8cd7a",
+  color: "#ff6266",
   live: "",
   github: "https://github.com/adarsh259gajula-eng/DriveLuxx",
   showcase: {
@@ -328,7 +283,7 @@ const studySphere: Project = {
   detail:
     "Students can meet in video rooms, chat with classmates, and ask an AI assistant questions about their PDFs or turn them into quizzes.",
   tags: ["React 19", "Node.js", "Socket.IO", "Jitsi", "FastAPI", "ChromaDB"],
-  color: "#c4a4ff",
+  color: "#ff6266",
   github: "https://github.com/adarsh259gajula-eng/StudySphere",
   live: "",
   showcase: {

@@ -1,18 +1,17 @@
-﻿import { Suspense, useState, useRef } from "react";
+﻿import { Suspense, useState } from "react";
 import { MotionConfig, motion, useScroll } from "framer-motion";
 import { Sun, Moon, Menu, X, ArrowUpRight, Rocket } from "lucide-react";
-const logo = "/logo.svg";
+import { NightShift } from "./sections/NightShift";
 import { profile as p, nav, ui } from "./data/content";
-import { usePage, dance } from "./hooks/usePage";
+import { usePage } from "./hooks/usePage";
 import { Hero } from "./sections/Hero";
-import { Playground } from "./sections/Playground";
+
 import { About, Experience, Socials } from "./sections/Profile";
 import { Projects } from "./sections/Projects";
 
 export function App() {
   const active = usePage(),
-    { scrollYProgress } = useScroll(),
-    clicks = useRef(0);
+    { scrollYProgress } = useScroll();
   const [light, toggle] = useState(false),
     [open, set] = useState(false);
   return (
@@ -25,15 +24,7 @@ export function App() {
             style={{ scaleX: scrollYProgress }}
           />
           <div className="wrap flex items-center justify-between">
-            <a
-              className="logo"
-              href="#top"
-              onClick={() => {
-                if (++clicks.current % 5 === 0) dance();
-                set(false);
-              }}
-            >
-              <img src={logo} width="36" alt="" />
+            <a className="logo" href="#top" onClick={() => set(false)}>
               {p.name.split(" ")[0]}
               <span>{p.suffix}</span>
             </a>
@@ -81,9 +72,8 @@ export function App() {
           <Suspense>
             <Hero />
           </Suspense>
-          <Suspense>
-            <Playground />
-          </Suspense>
+
+          <NightShift />
           <Suspense>
             <About />
           </Suspense>

@@ -1,29 +1,22 @@
 ﻿import { useRef, useState } from "react";
 import { motion, useScroll, useReducedMotion } from "framer-motion";
-import {
-  ExternalLink,
-  UserRound,
-  Route,
-  Send,
-  MessagesSquare,
-} from "lucide-react";
+import { ExternalLink, Send } from "lucide-react";
 import { profile as p, experience, socials, nav, ui } from "../data/content";
 import { GlassCard, SectionHeading, Tags } from "../components/Common";
-import { RobotSVG } from "../components/RobotSVG";
+
 export function About() {
   return (
     <section className="wrap blockSection" id="about">
-      <SectionHeading>
-        <UserRound />
-        {nav[0]}
-      </SectionHeading>
-      <div className="pair">
-        <GlassCard className="portrait">
-          <RobotSVG tone={1} />
-          <h3>{p.name}</h3>
-          <p>{p.bio}</p>
-        </GlassCard>
-        <GlassCard>
+      <SectionHeading>{nav[0]}</SectionHeading>
+      <div className="pair biography">
+        <div className="story">
+          <strong className="education">{p.education}</strong>
+          {p.bio.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+          <strong className="motto">{p.motto}</strong>
+        </div>
+        <aside className="toolkit">
           <h3>{ui.skills}</h3>
           <dl>
             {Object.entries(p.skills).map(([name, level]) => (
@@ -39,16 +32,7 @@ export function About() {
               </motion.div>
             ))}
           </dl>
-        </GlassCard>
-      </div>
-      <h3 className="mt-6">{ui.facts}</h3>
-      <div className="grid gap-3 md:grid-cols-3">
-        {p.facts.map((t) => (
-          <GlassCard key={t.title}>
-            <strong>{t.title}</strong>
-            <p className="mt-2">{t.detail}</p>
-          </GlassCard>
-        ))}
+        </aside>
       </div>
     </section>
   );
@@ -62,10 +46,7 @@ export function Experience() {
     reduce = useReducedMotion();
   return (
     <section className="wrap blockSection" id="experience">
-      <SectionHeading>
-        <Route />
-        {nav[2]}
-      </SectionHeading>
+      <SectionHeading>{nav[2]}</SectionHeading>
       <div ref={ref} className="timeline">
         <motion.div
           className="rail"
@@ -170,10 +151,7 @@ export function Socials() {
   }
   return (
     <section className="wrap blockSection" id="socials">
-      <SectionHeading>
-        <MessagesSquare />
-        {nav[3]}
-      </SectionHeading>
+      <SectionHeading>{nav[3]}</SectionHeading>
       <div className="pair">
         <div>
           <h3 className="call">{ui.contact}</h3>
@@ -207,9 +185,7 @@ export function Socials() {
             tabIndex={-1}
             autoComplete="off"
           />
-          <div className="peek">
-            <RobotSVG tone={2} />
-          </div>
+
           <fieldset disabled={sending} className="grid gap-4 min-w-0">
             <label>
               {ui.name} *

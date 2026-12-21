@@ -13,7 +13,6 @@ import {
   Pause,
   Play,
   X,
-  Layers,
 } from "lucide-react";
 import coupe from "../assets/coupe.svg";
 import { SectionHeading, Tags } from "../components/Common";
@@ -30,7 +29,7 @@ function Preview({ p }: { p: Project }) {
         </div>
         <div className="study-grid">
           <div className="participants" aria-hidden="true">
-            {["#b699ff", "#54e0ef", "#f698bc", "#bdf576"].map((color) => (
+            {["#ff5757", "#ffe5e5", "#f69898", "#f54343"].map((color) => (
               <span key={color} style={{ color }}>
                 <UserRound size={18} />
               </span>
@@ -382,10 +381,7 @@ export function Projects() {
   return (
     <section className="blockSection" id="projects" ref={area}>
       <div className="wrap flex justify-between items-center">
-        <SectionHeading>
-          <Layers />
-          {nav[1]}
-        </SectionHeading>
+        <SectionHeading>{nav[1]}</SectionHeading>
         <button
           className="icon"
           aria-label={paused ? ui.play : ui.pause}

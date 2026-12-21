@@ -1,12 +1,14 @@
 ﻿import { useEffect, useState } from "react";
 import { useReducedMotion } from "framer-motion";
-import { ArrowDownRight, Download } from "lucide-react";
+import { ArrowUpRight, Download, ArrowDown } from "lucide-react";
 import { profile as p, experience, socials, ui } from "../data/content";
-import { RobotSVG } from "../components/RobotSVG";
+
 const resume = [
   p.name,
   p.email,
-  p.bio,
+  ...p.bio,
+  p.motto,
+  p.education,
   ...socials.filter((s) => !s.url.startsWith("mailto:")).map((s) => s.url),
   Object.entries(p.skills)
     .map(([skill, level]) => skill + " — " + level)
@@ -61,15 +63,19 @@ export function Hero() {
             {p.status}
           </div>
           <h1>
-            {p.greeting} {p.name.split(" ")[0]} <span className="wave">👋</span>
+            {p.name.split(" ")[0]}
             <br />
-            <Typewriter />
+            {p.name.split(" ").slice(1).join(" ")}
+            <span>.</span>
           </h1>
+          <div className="role">
+            <Typewriter />
+          </div>
           <p>{p.tagline}</p>
           <div className="actions flex flex-wrap gap-3 mt-8">
             <a className="btn primary" href="#projects">
               {ui.work}
-              <ArrowDownRight size={19} />
+              <ArrowUpRight size={19} />
             </a>
             <a
               className="btn"
@@ -83,41 +89,31 @@ export function Hero() {
               {ui.resume}
             </a>
           </div>
-        </div>
-        <div className="scene" aria-hidden>
-          <div className="orbit" />
-          <div className="orbit second" />
-          <div className="portal">
-            <div />
-            <div />
-            <div />
-          </div>
-          {Array.from({ length: 40 }, (_, n) => (
-            <b
-              key={n}
-              className="star"
-              style={{
-                left: ((n * 37 + 7) % 96) + "%",
-                top: ((n * n * 13 + 17) % 92) + "%",
-                animationDelay: -n * 0.37 + "s",
-                color: ["#9467fb", "#49e5ff", "#ff87cf"][n % 3],
-              }}
-            >
-              {n % 5 === 0 ? "✦" : "•"}
-            </b>
-          ))}
-          <span className="code">{"</>"}</span>
-          <span className="code braces">{"{ }"}</span>
-          <div className="scout">
-            <RobotSVG tone={1} />
-          </div>
-          <div className="mainbot">
-            <RobotSVG sheet />
-          </div>
-          <div className="mini">
-            <RobotSVG tone={2} />
+          <div className="hero-socials">
+            {socials.map((s) => (
+              <a key={s.name} href={s.url} aria-label={s.name} title={s.name}>
+                <s.icon size={20} />
+              </a>
+            ))}
           </div>
         </div>
+        <figure className="scene">
+          <img className="contours" src="/contours.svg" alt="" />
+          <img
+            className="hero-portrait"
+            src="/adarsh-portrait.webp"
+            width="1254"
+            height="1254"
+            alt={p.portraitAlt}
+            fetchPriority="high"
+          />
+        </figure>
+      </div>
+      <div className="wrap hero-end">
+        <a href="#play">
+          <ArrowDown size={16} />
+          {p.scroll}
+        </a>
       </div>
     </section>
   );

@@ -1,0 +1,140 @@
+.runner {
+  margin-top: 38px;
+}
+.run-header,
+.run-footer,
+.run-stats,
+.run-stats span,
+.run-stats button,
+.run-action {
+  display: flex;
+  align-items: center;
+}
+.run-header,
+.run-footer {
+  justify-content: space-between;
+  gap: 14px;
+}
+.run-header {
+  margin-bottom: 16px;
+}
+.runner h2 {
+  font-size: clamp(26px, 3vw, 38px);
+  letter-spacing: -0.03em;
+}
+.runner h2:before {
+  display: none;
+}
+.run-stats,
+.run-footer span {
+  font: 500 13px var(--mono);
+  letter-spacing: 0.03em;
+}
+.run-stats {
+  gap: 20px;
+}
+.run-stats span {
+  gap: 7px;
+  white-space: nowrap;
+}
+.run-stats span + span {
+  color: var(--accent);
+}
+.run-stats button {
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+.run-stats button:disabled {
+  display: none;
+}
+.run-header {
+  min-height: 38px;
+}
+.run-stage {
+  position: relative;
+  display: block;
+  isolation: isolate;
+  width: 100%;
+  background: #110e17;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  touch-action: manipulation;
+  user-select: none;
+}
+.run-stage canvas {
+  width: 100%;
+  height: clamp(190px, 22vw, 268px);
+  display: block;
+}
+.run-action {
+  position: absolute;
+  left: 50%;
+  top: 43%;
+  transform: translate(-50%, -50%);
+  gap: 10px;
+  white-space: nowrap;
+  background: #0e0c12ed;
+  border: 1px solid #ffffff50;
+  border-radius: 6px;
+  padding: 12px 18px;
+  color: white;
+  font:
+    600 16px "Chakra Petch",
+    sans-serif;
+  box-shadow: 0 5px 24px #10020a66;
+}
+.run-stage:hover .run-action {
+  border-color: #ff6a6a;
+}
+.run-footer {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.run-footer span {
+  color: var(--accent);
+  text-transform: uppercase;
+  white-space: nowrap;
+  font-size: 11px;
+}
+@media (max-width: 600px) {
+  .run-header {
+    flex-wrap: wrap;
+  }
+  .run-stats {
+    font-size: 11px;
+    gap: 10px;
+  }
+  .run-stats button {
+    height: 30px;
+    width: 30px;
+  }
+  .run-action {
+    font-size: 14px;
+    padding: 9px 12px;
+  }
+  .run-footer {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .run-footer p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 385px) {
+  .runner h2 {
+    font-size: 22px;
+  }
+  .run-header {
+    gap: 6px;
+  }
+  .run-stats {
+    gap: 7px;
+  }
+  .run-stats span {
+    gap: 4px;
+  }
+}

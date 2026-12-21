@@ -1,6 +1,12 @@
 ﻿import { createRoot, hydrateRoot } from "react-dom/client";
 import { profile } from "./data/content";
 import { App } from "./App";
+import "@fontsource/chakra-petch/latin-700.css";
+import "@fontsource/chakra-petch/latin-600.css";
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-500.css";
+import "@fontsource/ibm-plex-sans/latin-600.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
 import "./style.css";
 document.title = profile.name + " | " + profile.roles[0];
 const root = document.getElementById("root")!;
