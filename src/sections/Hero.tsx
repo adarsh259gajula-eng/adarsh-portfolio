@@ -1,24 +1,8 @@
 ﻿import { useEffect, useState } from "react";
 import { useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Download, ArrowDown } from "lucide-react";
-import { profile as p, experience, socials, ui } from "../data/content";
+import { profile as p, socials, ui } from "../data/content";
 
-const resume = [
-  p.name,
-  p.email,
-  ...p.bio,
-  p.motto,
-  p.education,
-  ...socials.filter((s) => !s.url.startsWith("mailto:")).map((s) => s.url),
-  Object.entries(p.skills)
-    .map(([skill, level]) => skill + " — " + level)
-    .join("\n"),
-  ...experience.map((e) =>
-    [e.role, e.org, e.dates, ...e.items, e.certificate]
-      .filter(Boolean)
-      .join("\n"),
-  ),
-].join("\n\n");
 function Typewriter() {
   const reduce = useReducedMotion();
   const [state, set] = useState({
@@ -79,11 +63,7 @@ export function Hero() {
             </a>
             <a
               className="btn"
-              download={p.name + (p.resumeUrl ? ".pdf" : ".txt")}
-              href={
-                p.resumeUrl ||
-                "data:text/plain;charset=utf-8," + encodeURIComponent(resume)
-              }
+              download href={p.resumeUrl}
             >
               <Download size={17} />
               {ui.resume}

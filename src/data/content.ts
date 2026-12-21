@@ -24,7 +24,7 @@ export const profile = {
     "I build dashboards and software around everyday questions, from traffic delays to how students study together.",
   email: "adarsh259gajula@gmail.com",
   formSubmitId: "8620061d87e944abf1c4d2fc9be8b326",
-  resumeUrl: "",
+  resumeUrl: import.meta.env.BASE_URL + "Adarshh-Resume.pdf",
   bio: [
     "Hey, I'm Adarsh Gajula — a tech enthusiast, aspiring data scientist, and product management professional passionate about building meaningful digital experiences.",
     "I enjoy working at the intersection of technology, data, and business, transforming complex problems into practical, user-centric solutions. With hands-on experience in product management, programming, and data analytics, I'm constantly exploring emerging technologies, artificial intelligence, and automation.",
